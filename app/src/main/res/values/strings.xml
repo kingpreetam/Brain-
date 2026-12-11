@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Brain Battle</string>
+    <string name="app_tagline">Train Your Brain. Challenge Your Limits!</string>
+    <string name="play_now">Play Now</string>
+    <string name="daily_challenge">Daily Challenge</string>
+    <string name="game_modes">Game Modes</string>
+    <string name="leaderboard">Leaderboard</string>
+    <string name="achievements">Achievements</string>
+    <string name="shop">Shop</string>
+    <string name="profile">Profile</string>
+    <string name="settings">Settings</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="terms_conditions">Terms &amp; Conditions</string>
+    <string name="about_app">About Brain Battle</string>
+    <string name="exit_title">Leave Brain Battle?</string>
+    <string name="exit_message">Your level progress, Brain Coins, and streaks are safely saved offline.</string>
+    <string name="stay_button">Keep Playing</string>
+    <string name="exit_button">Exit Game</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Brain Battle",
+  "description": "Offline-first 2D brain training and puzzle game with 8 unique game modes, 1,200+ progressive levels, daily challenges, achievements, shop, and AdMob integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
